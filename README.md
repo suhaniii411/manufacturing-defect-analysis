@@ -59,10 +59,7 @@ This repository contains an exploratory data analysis (EDA) of a manufacturing d
 
 ## 🚀 How to Run the Notebook
 
-1. Clone this repository:
+1. **Clone this repository:**
    ```bash
-   git clone <your-repo-url>
-   cd <your-repo-folder>
-
-
-[def]: image4.png
+   git clone https://github.com/suhaniii411/manufacturing-defect-analysis.git
+   cd manufacturing-defect-analysis
